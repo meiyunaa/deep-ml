@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T19:53:46.575Z",
+  "generated_at": "2026-12-01T19:17:32.076Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -169,6 +169,19 @@
       "last_pushed_at": "2026-11-26T19:53:44.607Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:75": {
+      "kind": "problem",
+      "id": "75",
+      "title": "Generate a Confusion Matrix for Binary Classification",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/75",
+      "path": "problems/0075-generate-a-confusion-matrix-for-binary-classification",
+      "first_solved_at": "2026-12-01T19:17:31.349Z",
+      "last_pushed_at": "2026-12-01T19:17:31.349Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
