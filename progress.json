@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:41:26.117Z",
+  "generated_at": "2026-12-02T15:23:11.839Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -247,6 +247,19 @@
       "last_pushed_at": "2026-12-01T19:41:25.578Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:20": {
+      "kind": "problem",
+      "id": "20",
+      "title": "Decision Tree Learning",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/20",
+      "path": "problems/0020-decision-tree-learning",
+      "first_solved_at": "2026-12-02T15:23:09.491Z",
+      "last_pushed_at": "2026-12-02T15:23:09.491Z",
+      "language": "python",
+      "lines": 96
     }
   }
 }
